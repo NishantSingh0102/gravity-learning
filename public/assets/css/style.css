@@ -1,0 +1,173 @@
+.card{
+border-radius:14px;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+/* Simple Contact Section */
+.simple-contact {
+    background: #fdfaf5; /* light neutral background */
+    padding: 80px 0;
+    font-family: 'Arial', sans-serif;
+}
+
+.simple-contact h3 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.simple-contact p {
+    font-size: 1rem;
+    color: #555;
+    line-height: 1.6;
+}
+
+/* Form box */
+.contact-box {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-box input,
+.contact-box textarea {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.contact-box input:focus,
+.contact-box textarea:focus {
+    border-color: #b85c53;
+    box-shadow: 0 0 5px rgba(184, 92, 83, 0.3);
+    outline: none;
+}
+
+.contact-box textarea {
+    resize: vertical;
+}
+
+.contact-box button {
+    background: #b85c53;
+    color: #fff;
+    border: none;
+    padding: 12px 20px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.contact-box button:hover {
+    background: #a14f49;
+}
+
+/* Responsive */
+@media(max-width:768px){
+    .simple-contact {
+        padding: 50px 20px;
+    }
+
+    .simple-contact h3 {
+        font-size: 1.5rem;
+    }
+}
+
+.contact-box select {
+    width: 100%;
+    padding: 12px 45px 12px 15px; /* extra right padding for arrow */
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    background: #fff url('data:image/svg+xml;utf8,<svg fill="%236b6b6b" height="16" viewBox="0 0 320 512" xmlns="http://www.w3.org/2000/svg"><path d="M31.5 192h257c28.4 0 42.8 34.5 22.6 54.6l-128.5 128.5c-12.5 12.5-32.8 12.5-45.3 0L8.9 246.6C-11.3 226.5 3.1 192 31.5 192z"/></svg>') no-repeat right 15px center;
+    background-size: 16px;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    cursor: pointer;
+}
+
+.contact-box select:focus {
+    border-color: #b85c53;
+    box-shadow: 0 0 5px rgba(184, 92, 83, 0.3);
+    outline: none;
+}
+
+.center {
+    text-align: center;
+}
+
+
+
+.feature-card i {
+    color: #b85c53; /* main accent color */
+}
+
+.feature-card h5 {
+    font-size: 1.25rem;
+}
+
+.feature-card p {
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+/* Image inside card 1 */
+.feature-img {
+    max-width: 100%;
+    height: 120px; /* uniform height */
+    object-fit: cover;
+    border-radius: 8px;
+    display: block;
+    margin: 15px auto 0;
+}
+
+
+
+.feature-card {
+    border-radius: 14px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+/* Wrapper to control image size & centering */
+.feature-img-wrapper {
+    width: 120px;       /* fixed width for all images */
+    height: 120px;      /* fixed height for all images */
+    margin: 0 auto 15px; /* center horizontally, spacing below */
+    overflow: hidden;   /* crop if needed */
+    border-radius: 50%; /* circular image, optional */
+}
+
+/* Image styling */
+.feature-img-wrapper .feature-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* crop image to fill the circle */
+    display: block;
+    transition: transform 0.3s;
+}
+
+.feature-img-wrapper .feature-img:hover {
+    transform: scale(1.05); /* subtle zoom effect */
+}
+
+.course-image {
+    max-width: 100%;      /* responsive width */
+    max-height: 300px;    /* limits vertical size */
+    object-fit: cover;    /* keeps aspect ratio and crops excess */
+}
